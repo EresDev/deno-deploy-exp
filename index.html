@@ -8,5 +8,13 @@
 <body>
     <div id="root"></div>
     <script src="./dist/index.js"></script>
+    <script>
+        // Call the exported function to render the home page
+        window.onload = () => {
+            if (window.renderHomePage) {
+                window.renderHomePage();
+            }
+        };
+    </script>
 </body>
 </html>
